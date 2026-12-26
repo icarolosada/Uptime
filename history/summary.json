@@ -4,19 +4,18 @@
     "url": "https://larakalobarcelona.es/",
     "icon": "https://icons.duckduckgo.com/ip3/larakalobarcelona.es.ico",
     "slug": "larakalobarcelona",
-    "status": "down",
-    "uptime": "98.12%",
-    "uptimeDay": "80.97%",
-    "uptimeWeek": "76.83%",
-    "uptimeMonth": "90.36%",
-    "uptimeYear": "97.56%",
+    "status": "up",
+    "uptime": "98.09%",
+    "uptimeDay": "64.75%",
+    "uptimeWeek": "74.51%",
+    "uptimeMonth": "89.83%",
+    "uptimeYear": "97.52%",
     "time": 736,
-    "timeDay": 152,
-    "timeWeek": 254,
-    "timeMonth": 245,
-    "timeYear": 729,
+    "timeDay": 147,
+    "timeWeek": 244,
+    "timeMonth": 242,
+    "timeYear": 728,
     "dailyMinutesDown": {
-      "2026-08-04": 60,
       "2026-08-05": 439,
       "2026-08-06": 63,
       "2026-08-07": 34,
@@ -71,7 +70,8 @@
       "2026-12-21": 567,
       "2026-12-22": 508,
       "2026-12-23": 987,
-      "2026-12-25": 274
+      "2026-12-25": 479,
+      "2026-12-26": 29
     }
   }
 ]
